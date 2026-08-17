@@ -1,0 +1,8 @@
+{
+  "name": "SR One BD",
+  "description": "SR One BD - সবকিছু এক জায়গায় (Your One-Stop Online Shop). Multi-category premium e-commerce platform in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
